@@ -1,0 +1,21 @@
+{
+  "fechaEmision": "2026-12-01",
+  "emisor": {
+    "razonSocial": "EMPRESA DE PRUEBA S.A.",
+    "ruc": "1790000000001",
+    "estab": "001",
+    "ptoEmi": "001",
+    "secuencial": 1,
+    "direccion": "Av. Ejemplo y Calle Ficticia, Quito"
+  },
+  "comprador": {
+    "tipoIdentificacion": "07",
+    "razonSocial": "CONSUMIDOR FINAL",
+    "identificacion": "9999999999999"
+  },
+  "items": [
+    { "codigo": "LAV-KG", "descripcion": "Lavado por kilo", "cantidad": 5, "precioUnitario": 1.25 },
+    { "codigo": "EDR", "descripcion": "Edredón", "cantidad": 1, "precioUnitario": 8 }
+  ],
+  "pagos": [{ "formaPago": "01", "total": 16.39 }]
+}
